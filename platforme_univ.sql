@@ -1,17 +1,3 @@
--- ===================================
--- SUPPRESSION DES TABLES EXISTANTES
--- ===================================
-DROP TABLE IF EXISTS Porte;
-DROP TABLE IF EXISTS A_Lieu_Dans;
-DROP TABLE IF EXISTS Encadre;
-DROP TABLE IF EXISTS Enseigne;
-DROP TABLE IF EXISTS Note;
-DROP TABLE IF EXISTS Inscription;
-DROP TABLE IF EXISTS Examen;
-DROP TABLE IF EXISTS Cours;
-DROP TABLE IF EXISTS Salle;
-DROP TABLE IF EXISTS Enseignant;
-DROP TABLE IF EXISTS Etudiant;
 
 -- ===================================
 -- CREATION DES TABLES
