@@ -1186,3 +1186,30 @@ jOIN
 wHERE 
     E.nom = 'Lemoine' 
     AND E.prenom = 'Paul';
+
+
+
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+
+-
+-
+-
+-
+-
+-
+-
+-
+-
